@@ -1,0 +1,9 @@
+web/node_modules/
+web/.next/
+web/out/
+web/.turbo/
+web/.env*
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
